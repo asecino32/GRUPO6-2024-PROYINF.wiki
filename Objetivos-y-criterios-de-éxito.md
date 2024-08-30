@@ -1,4 +1,4 @@
 # Objetivos:
-- Crear un sofware
+- Crear un software
 
 # Criterios de éxitos:

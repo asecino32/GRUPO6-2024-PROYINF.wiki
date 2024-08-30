@@ -11,4 +11,4 @@ Amerika ya!!!!!
 
 - [Modelo de dominio]
 
-[Modelo de dominio]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+[Modelo de dominio]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Modelo-de-dominio

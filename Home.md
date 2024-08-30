@@ -1,12 +1,12 @@
 Welcome to the GRUPO6-2024-PROYINF wiki!
 
 Amerika ya!!!!!
-- Objetivos y criterios de éxito [link]
+- [Objetivos y criterios de éxito]
 
-[link]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
-- Actores relevantes y Diagrama de contexto [link2]
+[Objetivos y criterios de éxito]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+- [Actores relevantes y Diagrama de contexto]
 
-[link2]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
-- Modelo de dominio [link3]
+[Actores relevantes y Diagrama de contexto]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+- [Modelo de dominio]
 
-[link3]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+[Modelo de dominio]: https://www.youtube.com/watch?v=dQw4w9WgXcQ

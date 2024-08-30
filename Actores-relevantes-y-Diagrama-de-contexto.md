@@ -1,1 +1,4 @@
-# r
+# Actores relevantes:
+
+
+# Diagrama de contexto:

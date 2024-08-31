@@ -11,3 +11,4 @@ Actores Externos:
 
 
 # Diagrama de contexto:
+![Screenshot 2024-08-30 200047](https://github.com/user-attachments/assets/30080d37-2b85-4299-998c-4e49dcc694b2)

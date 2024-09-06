@@ -5,4 +5,4 @@
 # Criterios de éxito
 - Software capaz de filtrar la información de diferentes medios, utilizando IA.
 - Software capaz de categorizar la información filtrada.
-- Software amigable con con el usuario y el medio ambiente.
+- Software amigable con el usuario y el medio ambiente.

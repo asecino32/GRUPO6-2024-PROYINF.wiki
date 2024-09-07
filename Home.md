@@ -1,6 +1,5 @@
 Welcome to the GRUPO6-2024-PROYINF wiki!
 
-Amerika ya!!!!!
 - [Objetivos y criterios de éxito]
 
 [Objetivos y criterios de éxito]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Objetivos-y-criterios-de-exito

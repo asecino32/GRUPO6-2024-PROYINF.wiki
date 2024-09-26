@@ -12,6 +12,6 @@ Welcome to the GRUPO6-2024-PROYINF wiki!
 
 [Modelo de dominio]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Modelo-de-dominio
 
--[Diagramas de secuencia]
+- [Diagramas de secuencia]
 
 [Diagramas de secuencia]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Diagrama-de-Secuencia

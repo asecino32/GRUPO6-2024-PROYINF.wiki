@@ -1,5 +1,5 @@
-# HU01
+# Diagrama de Secuencia HU01
 
-# HU02
+# Diagrama de Secuencia HU02
 
-# HU03
+# Diagrama de Secuencia HU03

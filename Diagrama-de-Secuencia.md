@@ -4,3 +4,4 @@
 # Diagrama de Secuencia HU02
 
 # Diagrama de Secuencia HU03
+![hu3](https://github.com/user-attachments/assets/d422203a-71cb-42e6-81ae-ba5f3adddaf7)

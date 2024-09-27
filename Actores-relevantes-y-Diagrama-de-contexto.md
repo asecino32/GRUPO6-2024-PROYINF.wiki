@@ -10,4 +10,4 @@ Actores Externos:
 -Usuarios: Personas que leerán los boletines, Profesionales de los servicios del Minagri (FIA, Inia, Ciren, Conaf, Odepa, Infor, Sag, Indap), Corfo, Min. Ciencias, Universidades, Empresas Consultoras.<br>
 
 # Diagrama de contexto:
-![Screenshot 2024-09-24 204917](https://github.com/user-attachments/assets/f1c96f85-3ad9-4f48-8ad3-74ee6f06f269)
+![diagrama](https://github.com/user-attachments/assets/81cc346a-23a8-4de2-aad8-c012d0eb9213)

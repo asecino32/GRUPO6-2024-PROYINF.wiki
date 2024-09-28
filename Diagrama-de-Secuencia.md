@@ -5,4 +5,4 @@
 ![image](https://github.com/user-attachments/assets/e4dfd0a6-11cb-4cc4-ad77-550ae360730f)
 
 # Diagrama de Secuencia HU03
-![hu3](https://github.com/user-attachments/assets/d422203a-71cb-42e6-81ae-ba5f3adddaf7)
+![hu3](https://github.com/user-attachments/assets/b2350fc4-ca61-49b5-9371-2e6d50724303)

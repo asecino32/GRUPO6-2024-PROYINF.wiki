@@ -15,3 +15,7 @@ Welcome to the GRUPO6-2024-PROYINF wiki!
 - [Diagramas de secuencia]
 
 [Diagramas de secuencia]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Diagrama-de-Secuencia
+
+- [Progreso Hitos]
+
+[Progreso Hitos]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Progresos-hitos

@@ -1,4 +1,4 @@
-# Hito 4
+# API
 Algolia podría ser muy útil en nuestro proyecto de creación de boletines que implique el procesamiento de revistas y otros materiales de contenido de la industria agronoma. Aquí hay razones específicas para su uso:
 
 *  Búsqueda rápida de contenido: Algolia permite una búsqueda instantánea y eficiente a través de grandes volúmenes de datos, facilitando a los creadores de boletines localizar el contenido relevante en cuestión de segundos.

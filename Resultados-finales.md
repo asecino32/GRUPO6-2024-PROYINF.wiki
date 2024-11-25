@@ -15,7 +15,7 @@ Asociada a las HU:"Yo como funcionario de la fundación para la innovación agra
 
 # Principales funcionalidades
 
-### 2. Matriz de trazabilidad
+### Matriz de trazabilidad
 
 | **Funcionalidad**               | **Historia de usuario asociada**                                                                                                                                   | **Estado**          |
 |----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
@@ -25,9 +25,16 @@ Asociada a las HU:"Yo como funcionario de la fundación para la innovación agra
 | Subida y visualización de fuente              | _"Yo como funcionario de la fundación para la innovación agraria, quiero ingresar distintas fuentes al sistema para tener un repositorio amplio."_                                                                               | **Completado**    |
 
 
-# Objetivos del proyecto //
-Proyecto exitoso
+# Objetivos del proyecto
+Pregunta: ¿Fue un éxito el proyecto?
 
-# Puntos que influyeron
-//Cactus
+Como grupo, concluimos que el proyecto fue un éxito parcial. Logramos implementar las funcionalidades clave que permiten la consulta y visualización de boletines, pero algunas funcionalidades secundarias quedaron pendientes o incompletas.
 
+# Factores que influyeron en el resultado:
+Aspectos positivos:
+Buena comunicación y colaboración entre los miembros del equipo.
+El reparto de tareas se ha realizado de manera estratégica, aprovechando las habilidades y capacidades de cada miembro para maximizar la eficiencia.
+
+Aspectos negativos:
+Tiempo limitado para la implementación de ciertas características.
+Falta de experiencia previa con bootstrap.

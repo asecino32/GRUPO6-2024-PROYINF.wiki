@@ -13,11 +13,21 @@ Asociada a las HU: "Yo como lector de los boletines de la fundación para la inn
 Permite a los usuarios acceder y consultar boletines organizados por categorías y fechas.
 Asociada a las HU:"Yo como funcionario de la fundación para la innovación agraria, quiero ingresar distintas fuentes al sistema para tener un repositorio amplio."
 
-#Principales funcionalidades
+# Principales funcionalidades
 
-#Objetivos del proyecto //
+### 2. Matriz de trazabilidad
+
+| **Funcionalidad**               | **Historia de usuario asociada**                                                                                                                                   | **Estado**          |
+|----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
+| Consulta por Area       | _"Yo como: trabajador de la fundación para la innovación agraria, quiero filtrar diversos documentos para elegir los más adecuados para nuestro artículo.."_                                                     | **Parcialmente**      |
+| Sistema de búsqueda              | _"Como usuario, quiero buscar boletines específicos utilizando palabras clave."_                                                                                  | **Completado**      |
+| Interfaz responsiva              | _"Como usuario, quiero acceder al sistema desde cualquier dispositivo sin inconvenientes."_                                                                       | **Completado**      |
+| Gestión de usuarios              | _"Como administrador, quiero gestionar roles para controlar el acceso al sistema."_                                                                               | **Parcialmente**    |
+
+
+# Objetivos del proyecto //
 Proyecto exitoso
 
-#Puntos que influyeron
+# Puntos que influyeron
 //Cactus
 

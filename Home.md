@@ -23,3 +23,7 @@ Welcome to the GRUPO6-2024-PROYINF wiki!
 - [Progreso Hitos]
 
 [Progreso Hitos]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Progresos-hitos
+
+- [Resultados finales]
+
+[Resultados finales]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Resultados-finales

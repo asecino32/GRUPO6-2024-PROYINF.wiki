@@ -29,6 +29,6 @@
 [Resultados finales]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Resultados-finales
 # 2025-01
 
-[Autoevaluación del proyecto (usando metodología SEMAT)]
+[Autoevaluación del proyecto (SEMAT)]
 
-[Autoevaluación del proyecto (usando metodología SEMAT)]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Autoevaluaci%C3%B3n-del-proyecto
+[Autoevaluación del proyecto (SEMAT)]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Autoevaluaci%C3%B3n-del-proyecto

@@ -1,4 +1,4 @@
-Welcome to the GRUPO6-2024-PROYINF wiki!
+# Welcome to the GRUPO6-2024-PROYINF wiki 2024-02!
 
 - [Objetivos y criterios de éxito]
 
@@ -27,3 +27,9 @@ Welcome to the GRUPO6-2024-PROYINF wiki!
 - [Resultados finales]
 
 [Resultados finales]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Resultados-finales
+
+# Welcome to the GRUPO19-2025-PROYINF wiki 2025-01!
+
+- [Autoevaluación del proyecto (usando metodología SEMAT)]
+
+[Autoevaluación del proyecto (usando metodología SEMAT)]: www.hola.cl

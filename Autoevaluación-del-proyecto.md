@@ -1,3 +1,7 @@
+# Autoevaluación del proyecto
+
+# Alphas prioritarios
+
 # Riesgos identificados
 Se han visualizado 3 posibles riesgos, los cuales se muestran ordenados de mayor a menor gravedad:
 

@@ -1,6 +1,22 @@
 # Autoevaluación del proyecto
 
 # Alphas prioritarios
+De los posibles alphas presentados, se eligieron 2 prioritarios en el proyecto los cuales son:
+
+* Software System
+* Team
+
+De los cuales se eligieron debido a:
+
+1. Software System: Se eligio debido a que como grupo vimos que este punto se necesita mejorar debido a que existen bastantes problemas con este punto como que el sistema no tiene pruebas automaticas si no que los errores se deben probar de forma manual, o que el codigo no esta completamente modularizado por lo que el escalamiento de este puede ser complejo.
+
+  * Medidas concretas y operacionales: Refactorizar el código para mejorar la modularidad y reutilización, implementar pruebas unitarias y de integración 
+    con herramientas, constante mantenimiento del software en caso de presencia de errores.
+
+2. Team: Este proceso se eligio debido a que escencial para poder tener un buen desarrollo del software y ademas de que sea eficaz en el objetivo planteado y eficiente a la hora de gestionar el tiempo de desarrollo.
+
+  * Medidas concretas y operacionales: Establecer reuniones semanales de seguimiento usando metodologías ágiles, definir claramente las responsabilidades 
+    de cada miembro, minimizar el backtracking y el trabajo, y eliminar continuamente los residuos del desarrollo.
 
 # Riesgos identificados
 Se han visualizado 3 posibles riesgos, los cuales se muestran ordenados de mayor a menor gravedad:

@@ -30,6 +30,6 @@
 
 # Welcome to the GRUPO19-2025-PROYINF wiki 2025-01!
 
-- [Autoevaluación del proyecto (usando metodología SEMAT)]
+- [Autoevaluación del proyecto (usando metodología SEMAT), alphas y riesgos]
 
-[Autoevaluación del proyecto (usando metodología SEMAT)]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Autoevaluaci%C3%B3n-del-proyecto
+[Autoevaluación del proyecto (usando metodología SEMAT), alphas y riesgos]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Autoevaluaci%C3%B3n-del-proyecto

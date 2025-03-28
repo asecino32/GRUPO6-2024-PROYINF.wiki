@@ -1,5 +1,26 @@
 # Autoevaluación del proyecto
 
+* Opportunity:
+![Opportunity](https://github.com/user-attachments/assets/b5c4bbdf-1d5b-4805-bc6b-0b9e74b72e37)
+
+* Requirements:
+![Requirements](https://github.com/user-attachments/assets/73e8d759-b136-4e74-849b-477519b069b1)
+
+* SoftwareSystem:
+![SoftwareSystem](https://github.com/user-attachments/assets/15c7a6f3-5bff-49da-ab9d-49ed4a4d6cb1)
+
+* StakeHolders:
+![Stakeholders](https://github.com/user-attachments/assets/31e640b1-eb55-4c41-8e56-57d92719afa7)
+
+* Team:
+![Team](https://github.com/user-attachments/assets/816320c6-d5b7-428b-954a-8b179a7523ad)
+
+* WayOfWorking:
+![WayOfWorking](https://github.com/user-attachments/assets/6b155cc5-14c0-4ca5-b727-b5b8f40c6951)
+
+* Work:
+![Work](https://github.com/user-attachments/assets/b58fc63a-12e0-477f-ac91-eeaf703c285c)
+
 # Alphas prioritarios
 De los posibles alphas presentados, se eligieron 2 prioritarios en el proyecto los cuales son:
 

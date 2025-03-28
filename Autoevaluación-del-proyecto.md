@@ -58,7 +58,7 @@ Se eligió este Alpha porque un equipo bien organizado es fundamental para el é
 * Minimizar el backtracking y eliminar continuamente los residuos del desarrollo para optimizar el flujo de trabajo.
 
 # Riesgos identificados
-Se han visualizado 3 posibles riesgos, los cuales se muestran ordenados de mayor a menor gravedad:
+Se han visualizado 2 posibles riesgos, los cuales se muestran ordenados de mayor a menor gravedad:
 
 1. No cumplir con todos los requerimientos del cliente, debido a la falta de comunicación con él, esto afectaría con la entrega del proyecto; a su vez tendría un alto impacto en la entrega y una alta probabilidad de ocurrir de no tomarse las medidas correspondientes. Las medidas a tomar serían agendar reuniones con el cliente y recoger retroalimentación para detectar desviaciones a tiempo.
 

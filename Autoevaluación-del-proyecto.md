@@ -22,7 +22,6 @@
 ![Work](https://github.com/user-attachments/assets/b58fc63a-12e0-477f-ac91-eeaf703c285c)
 
 # Alphas prioritarios
-Selección de Alphas
 
 De los posibles Alphas presentados, se eligieron dos prioritarios para el proyecto:
 

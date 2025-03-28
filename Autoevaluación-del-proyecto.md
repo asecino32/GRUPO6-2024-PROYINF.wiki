@@ -22,22 +22,41 @@
 ![Work](https://github.com/user-attachments/assets/b58fc63a-12e0-477f-ac91-eeaf703c285c)
 
 # Alphas prioritarios
-De los posibles alphas presentados, se eligieron 2 prioritarios en el proyecto los cuales son:
+Selección de Alphas
 
-* Software System
-* Team
+De los posibles Alphas presentados, se eligieron dos prioritarios para el proyecto:
 
-De los cuales se eligieron debido a:
+1. Software System (Sistema de Software)
 
-1. Software System: Se eligio debido a que como grupo vimos que este punto se necesita mejorar debido a que existen bastantes problemas con este punto como que el sistema no tiene pruebas automaticas si no que los errores se deben probar de forma manual, o que el codigo no esta completamente modularizado por lo que el escalamiento de este puede ser complejo.
 
-  * Medidas concretas y operacionales: Refactorizar el código para mejorar la modularidad y reutilización, implementar pruebas unitarias y de integración 
-    con herramientas, constante mantenimiento del software en caso de presencia de errores.
+2. Team (Equipo de Trabajo)
 
-2. Team: Este proceso se eligio debido a que escencial para poder tener un buen desarrollo del software y ademas de que sea eficaz en el objetivo planteado y eficiente a la hora de gestionar el tiempo de desarrollo.
 
-  * Medidas concretas y operacionales: Establecer reuniones semanales de seguimiento usando metodologías ágiles, definir claramente las responsabilidades 
-    de cada miembro, minimizar el backtracking y el trabajo, y eliminar continuamente los residuos del desarrollo.
+
+Justificación de la selección
+
+1. **Software System:**
+Este Alpha fue seleccionado porque el sistema presenta varias áreas de mejora que impactan directamente en su calidad y escalabilidad. Actualmente, la ausencia de pruebas automatizadas obliga a realizar pruebas manuales, lo que aumenta el riesgo de errores no detectados. Además, el código no está completamente modularizado, lo que dificulta su mantenimiento y escalabilidad.
+
+  **Medidas concretas y operacionales:**
+
+* Refactorizar el código para mejorar su modularidad y reutilización.
+
+* Implementar pruebas unitarias y de integración mediante herramientas especializadas.
+
+* Mantener una supervisión constante del software para identificar y corregir errores de manera proactiva.
+
+
+2. **Team:**
+Se eligió este Alpha porque un equipo bien organizado es fundamental para el éxito del desarrollo del software. La falta de una gestión eficiente del equipo puede generar retrasos, aumentar el trabajo innecesario (backtracking) y afectar la productividad.
+
+  **Medidas concretas y operacionales:**
+
+* Establecer reuniones semanales de seguimiento utilizando metodologías ágiles.
+
+* Definir claramente las responsabilidades de cada miembro para evitar redundancias y confusiones.
+
+* Minimizar el backtracking y eliminar continuamente los residuos del desarrollo para optimizar el flujo de trabajo.
 
 # Riesgos identificados
 Se han visualizado 3 posibles riesgos, los cuales se muestran ordenados de mayor a menor gravedad:

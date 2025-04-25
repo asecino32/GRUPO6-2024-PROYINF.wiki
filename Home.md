@@ -33,3 +33,7 @@
 - [Autoevaluación del proyecto (usando metodología SEMAT), alphas y riesgos]
 
 [Autoevaluación del proyecto (usando metodología SEMAT), alphas y riesgos]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Autoevaluaci%C3%B3n-del-proyecto
+
+- [Planning Poker]
+
+[Planning Poker]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Planning-Poker

@@ -41,3 +41,7 @@
 - [Diagrama del Proceso descrito por el cliente]
 
 [Diagrama del Proceso descrito por el cliente]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Diagrama-del-Proceso-descrito-por-el-cliente
+
+- [Temp]
+
+[Temp]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Nombre%E2%80%90Temporal

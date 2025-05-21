@@ -42,6 +42,6 @@
 
 [Diagrama del Proceso descrito por el cliente]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Diagrama-del-Proceso-descrito-por-el-cliente
 
-- [Temp]
+- [Input, output y contexto de casos de prueba]
 
-[Temp]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Nombre%E2%80%90Temporal
+[Input, output y contexto de casos de prueba]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Input,-output-y-contexto-de-casos-de-prueba

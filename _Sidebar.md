@@ -44,3 +44,7 @@
 [Input, output y contexto de casos de prueba]
 
 [Input, output y contexto de casos de prueba]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Input,-output-y-contexto-de-casos-de-prueba
+
+- [Evaluación de Arquitectura]
+
+[Evaluación de Arquitectura]: https://github.com/asecino32/GRUPO6-2024-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura

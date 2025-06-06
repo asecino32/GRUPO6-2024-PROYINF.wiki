@@ -10,7 +10,7 @@ HU9 (Roles)
 Añadir permisos granulares (ej: "editor" puede borrar boletines pero no gestionar usuarios).
 Implementar SSO (Single Sign-On) para interoperabilidad con otros sistemas (ej: Google Workspace).
 
-##Trade-offs y Riesgos Identificados
+### Trade-offs y Riesgos Identificados
 
 | **Historia de Usuario** | **Trade-off**                                  | **Riesgo Asociado**                          |
 |-------------------------|-----------------------------------------------|---------------------------------------------|

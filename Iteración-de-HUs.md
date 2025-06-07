@@ -16,9 +16,9 @@
 
 - Instaurar validación las plantillas HTML
 
-## Riesgos
+## Riesgos asociados
 
-- 
+- Agregar código adicional
 
 ### Rationale:
 
@@ -44,9 +44,9 @@
 
 - Implementar grupos de Django para permisos más granulares
 
-## Riesgos
+## Riesgos asociados
 
--
+- Tener que modificar el como funciona la base de datos para ajustarlo a lo que se busca
 
 ### Rationale:
 

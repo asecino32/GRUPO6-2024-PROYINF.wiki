@@ -16,6 +16,9 @@
 
 - Instaurar validación las plantillas HTML
 
+## Riesgos
+
+- 
 
 ### Rationale:
 
@@ -40,6 +43,10 @@
 - Cambiar el login de staff para usar email/contraseña en lugar de nombre/apellido
 
 - Implementar grupos de Django para permisos más granulares
+
+## Riesgos
+
+-
 
 ### Rationale:
 

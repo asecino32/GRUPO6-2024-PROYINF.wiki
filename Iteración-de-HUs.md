@@ -1,22 +1,21 @@
-HU7 (Plantillas)
+## HU7 (Plantillas)
 
-- Cambios propuestos:
-Permitir guardar plantillas personalizadas (CA3: Dado un usuario, podrá guardar su diseño como plantilla reusable).
-Optimizar carga de plantillas con caché (mejora rendimiento).
+### Problemas:
 
-HU9 (Roles)
+- No hay pruebas unitarias para las funcionalidades relacionadas a plantillas
 
-- Cambios propuestos:
-Añadir permisos granulares (ej: "editor" puede borrar boletines pero no gestionar usuarios).
-Implementar SSO (Single Sign-On) para interoperabilidad con otros sistemas (ej: Google Workspace).
+- La lógica de sustitución de variables es frágil (usa reemplazos directos de strings)
 
-### Trade-offs y Riesgos Identificados
+- No hay validación del HTML ingresado en las plantillas
 
-| **Historia de Usuario** | **Trade-off**                                  | **Riesgo Asociado**                          |
-|-------------------------|-----------------------------------------------|---------------------------------------------|
-| **HU7** (Plantillas)    | Plantillas complejas (flexibilidad) vs. Plantillas simples (rendimiento). | Dificultad para mantener consistencia visual al añadir muchas personalizaciones. |
-| **HU9** (Roles)         | Roles granulares (control preciso) vs. Roles simples (facilidad de gestión). | Confusión en asignación de permisos si hay demasiados roles. |
+- Falta manejo de errores durante la generación de PDFs
 
-### Acciones Recomendadas
-1. **HU7**: Usar caché para plantillas frecuentes y limitar personalizaciones avanzadas a roles específicos.
-2. **HU9**: Documentar permisos claramente y usar herramientas de gestión de roles (ej: RBAC).
+## HU9 (Roles)
+
+### Problemas:
+
+- La autenticación de staff por nombre/apellido es poco segura y no sigue prácticas estándar
+
+- Falta manejo de permisos más granular (todos los staff tienen los mismos permisos)
+
+- Las pruebas no cubren todos los casos edge (como usuarios inactivos)

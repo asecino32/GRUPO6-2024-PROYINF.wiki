@@ -10,7 +10,7 @@
 
 - Falta manejo de errores durante la generación de PDFs
 
-### Modificaciones:
+### Trade-off:
 
 - Implementar manejo de errores al crear un PDF
 
@@ -35,7 +35,7 @@
 
 - Las pruebas no cubren todos los casos bordes (como usuarios inactivos)
 
-### Modificaciones:
+### Trade-off:
 
 - Cambiar el login de staff para usar email/contraseña en lugar de nombre/apellido
 

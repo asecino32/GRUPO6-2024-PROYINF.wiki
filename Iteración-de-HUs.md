@@ -18,6 +18,5 @@ Implementar SSO (Single Sign-On) para interoperabilidad con otros sistemas (ej: 
 | **HU9** (Roles)         | Roles granulares (control preciso) vs. Roles simples (facilidad de gestión). | Confusión en asignación de permisos si hay demasiados roles. |
 
 ### Acciones Recomendadas
-1. **HU6**: Implementar un sistema híbrido (filtro automático + revisión manual para casos dudosos).
-2. **HU7**: Usar caché para plantillas frecuentes y limitar personalizaciones avanzadas a roles específicos.
-3. **HU9**: Documentar permisos claramente y usar herramientas de gestión de roles (ej: RBAC).
+1. **HU7**: Usar caché para plantillas frecuentes y limitar personalizaciones avanzadas a roles específicos.
+2. **HU9**: Documentar permisos claramente y usar herramientas de gestión de roles (ej: RBAC).

@@ -16,7 +16,7 @@
 
 - Instaurar validación las plantillas HTML
 
-## Riesgos asociados
+### Riesgos asociados:
 
 - Agregar código adicional
 
@@ -44,7 +44,7 @@
 
 - Implementar grupos de Django para permisos más granulares
 
-## Riesgos asociados
+### Riesgos asociados:
 
 - Tener que modificar el como funciona la base de datos para ajustarlo a lo que se busca
 

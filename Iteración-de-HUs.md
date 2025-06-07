@@ -10,6 +10,21 @@
 
 - Falta manejo de errores durante la generación de PDFs
 
+### Modificaciones:
+
+- Implementar manejo de errores al crear un PDF
+
+- Instaurar validación las plantillas HTML
+
+
+### Rationale:
+
+- Mayor seguridad al validar el contenido HTML
+
+- Sistema de plantillas más robusto usando el motor de Django
+
+- Mejor experiencia de usuario con manejo adecuado de errores
+
 ## HU9 (Roles)
 
 ### Problemas:
@@ -18,4 +33,18 @@
 
 - Falta manejo de permisos más granular (todos los staff tienen los mismos permisos)
 
-- Las pruebas no cubren todos los casos edge (como usuarios inactivos)
+- Las pruebas no cubren todos los casos bordes (como usuarios inactivos)
+
+### Modificaciones:
+
+- Cambiar el login de staff para usar email/contraseña en lugar de nombre/apellido
+
+- Implementar grupos de Django para permisos más granulares
+
+### Rationale:
+
+- Mayor seguridad al seguir prácticas estándar de autenticación
+
+- Más flexibilidad para asignar diferentes permisos
+
+- Mejor organización del código con decoradores específicos
